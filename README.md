@@ -15,12 +15,12 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou graduando em **Sistemas de Informação no CEFET/RJ** e estagiário de **QA e DevOps na PGE/RJ**. Minha experiência reúne desenvolvimento de integrações, investigação de bugs, validação de dados e testes de software.
+Sou estudante de **Sistemas de Informação na UFCIRJ** (antigo CEFET/RJ) e estagiário em **Engenharia de Software na PGE-RJ**. Entrei pela área de qualidade e hoje atuo em quase todo o ciclo de desenvolvimento, em um time ágil com Scrum.
 
-No trabalho, atuo com **Java, Apache Kafka, Quarkus e Apache Camel**, além de SQL e fluxos baseados em CDC. Nos projetos pessoais e como freelancer, desenvolvo aplicações com **React, Node.js e PostgreSQL**, do backend à interface.
+No trabalho, uso **Java, Kafka, Debezium, PHP, Python e OpenShift**. Nos projetos pessoais e como freelancer, desenvolvo aplicações com **React, Node.js e PostgreSQL**, do backend à interface.
 
-- 🎓 Conclusão da graduação prevista para **dezembro de 2026** · CR **8,5**.
-- 📚 Experiência em monitoria de **Linguagem de Programação (C)** e **Geometria Analítica**.
+- 🎓 Formatura prevista para **dezembro de 2026** · CR **8,5** · TCC aprovado com **nota 10**.
+- 📚 Fui monitor de **Linguagem de Programação (C)** e de **Geometria Analítica**.
 - 🧪 Vivência com testes manuais, exploratórios, de API e E2E, usando **Postman, Playwright e Cucumber**.
 - 🔎 Gosto de entender o problema, investigar a causa e validar a solução com código, dados e testes.
 - 🌌 Fora do código, também me interesso por astronomia e inovação.
@@ -29,9 +29,11 @@ No trabalho, atuo com **Java, Apache Kafka, Quarkus e Apache Camel**, além de S
 
 | Área | Experiência |
 | :--- | :--- |
-| **Integrações e backend** | APIs REST, consumo de eventos Kafka e sincronização de dados entre sistemas com Java, Quarkus e Apache Camel. |
-| **Qualidade de software** | Cenários de teste, automação, investigação e reteste de defeitos, validação de regras de negócio e prevenção de regressões. |
-| **Dados** | Consultas e scripts SQL para diagnóstico de inconsistências, cargas completas e incrementais e conferência de dados. |
+| **Desenvolvimento e integração** | Produtores e consumidores Kafka em Java e pipelines de CDC com Debezium, que replicam dados entre bancos de sistemas diferentes. Correção de incidentes críticos em produção em PHP, Node.js e React. |
+| **Engenharia de dados** | Migração de uma base legada e não normalizada para o novo modelo relacional, com a carga completa. Scripts em Python e SQL para popular e carregar dados em novos sistemas e ambientes de teste. |
+| **Qualidade de software** | Automação de testes com Playwright e Cucumber (BDD) e ciclo completo de bugs no Mantis, do registro ao reteste e fechamento. |
+| **Análise e modelagem** | Levantamento de requisitos com as áreas de negócio, modelagem do banco de dados e escrita das histórias de usuário de novos sistemas. |
+| **DevOps** | Acompanhamento de deploys e monitoramento de aplicações no OpenShift. |
 | **Desenvolvimento web** | Aplicações com React, Node.js/Express e NestJS, autenticação, persistência e integração de APIs. |
 
 ### 🛠️ Tecnologias e ferramentas
@@ -43,6 +45,7 @@ No trabalho, atuo com **Java, Apache Kafka, Quarkus e Apache Camel**, além de S
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=18181B">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
 </p>
 
@@ -54,6 +57,7 @@ No trabalho, atuo com **Java, Apache Kafka, Quarkus e Apache Camel**, além de S
   <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white">
   <img alt="Quarkus" src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white">
   <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white">
+  <img alt="Debezium" src="https://img.shields.io/badge/Debezium-18181B?style=flat-square&logoColor=white">
   <img alt="Apache Camel" src="https://img.shields.io/badge/Apache_Camel-E97826?style=flat-square&logo=apachecamel&logoColor=white">
 </p>
 
@@ -61,6 +65,7 @@ No trabalho, atuo com **Java, Apache Kafka, Quarkus e Apache Camel**, além de S
 
 <p>
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
 </p>
@@ -80,6 +85,7 @@ No trabalho, atuo com **Java, Apache Kafka, Quarkus e Apache Camel**, além de S
   <img alt="Cucumber" src="https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=18181B">
   <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img alt="OpenShift" src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
 </p>
